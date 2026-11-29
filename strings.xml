@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TV Lite</string>
+
+    <!-- Navegação -->
+    <string name="nav_youtube">YouTube</string>
+    <string name="nav_gfn">GeForce NOW</string>
+    <string name="nav_screensaver">Ecrã de Bloqueio</string>
+    <string name="nav_settings">Definições</string>
+
+    <!-- YouTube -->
+    <string name="yt_trending">Em Destaque</string>
+    <string name="yt_search">Pesquisar</string>
+    <string name="yt_favorites">Favoritos</string>
+    <string name="search_results">Resultados</string>
+    <string name="search_hint">Pesquisar vídeos…</string>
+
+    <!-- GeForce NOW -->
+    <string name="gfn_library">Biblioteca de Jogos</string>
+    <string name="gfn_launch">Abrir GeForce NOW</string>
+    <string name="gfn_webapp">Web App</string>
+    <string name="gfn_description">Acede à tua biblioteca e joga na cloud</string>
+
+    <!-- Screensaver -->
+    <string name="screensaver_name">TV Lite Screensaver</string>
+    <string name="ss_settings">Configurar Screensaver</string>
+    <string name="ss_preview">Pré-visualizar</string>
+
+    <!-- Definições -->
+    <string name="settings_youtube_key">Chave YouTube API</string>
+    <string name="settings_screensaver">Intervalo de Slides</string>
+    <string name="settings_category_yt">YouTube</string>
+    <string name="settings_category_ss">Screensaver</string>
+    <string name="pref_ss_interval_title">Intervalo (segundos)</string>
+    <string name="pref_ss_interval_summary">Tempo entre imagens</string>
+</resources>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <PreferenceCategory
+        android:title="@string/settings_category_ss"
+        app:iconSpaceReserved="false">
+
+        <SeekBarPreference
+            android:key="ss_interval"
+            android:title="@string/pref_ss_interval_title"
+            android:summary="@string/pref_ss_interval_summary"
+            android:defaultValue="10"
+            app:min="5"
+            android:max="60"
+            app:showSeekBarValue="true"
+            app:iconSpaceReserved="false" />
+
+        <ListPreference
+            android:key="ss_style"
+            android:title="Estilo do screensaver"
+            android:defaultValue="thumbnails"
+            android:entries="@array/ss_style_entries"
+            android:entryValues="@array/ss_style_values"
+            app:iconSpaceReserved="false" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:title="@string/settings_category_yt"
+        app:iconSpaceReserved="false">
+
+        <Preference
+            android:key="yt_region"
+            android:title="Região do Trending"
+            android:summary="PT — Portugal"
+            app:iconSpaceReserved="false" />
+
+    </PreferenceCategory>
+
+</PreferenceScreen>
